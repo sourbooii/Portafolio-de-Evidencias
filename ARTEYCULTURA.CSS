@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #2b3083;
+
+}
+
+#conteItemsCarrusel{
+    height: 470px;
+    overflow:hidden;
+
+}
+.itemCarrusel{
+    height: 470px ;
+    position: relative;
+}
+
+.tarjetaCarrusel{
+    height: 100%;
+}
+
+.flechasCarrusel{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#tarjetaCarrusel1-1{
+    background-color: rgb(101, 188, 247);
+}
+
+#tarjetaCarrusel1-2{
+    background-color: rgb(101, 188, 247);
+}
+
+#tarjetaCarrusel1-3{
+    background-color: rgb(101, 188, 247);
+}
+#tarjetaCarrusel1-4{
+    background-color: rgb(101, 188, 247);
+}
+#tarjetaCarrusel1-5{
+    background-color: rgb(101, 188, 247);
+    
+}
+#tarjetaCarrusel1-6{
+    background-color: rgb(101, 188, 247);
+}
+
+
+a{
+    text-decoration: none;
+}
